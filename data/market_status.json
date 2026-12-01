@@ -1,35 +1,35 @@
 {
-  "timestamp": "2026-11-30T22:07:28.674061+09:00",
+  "timestamp": "2026-12-01T14:35:17.395451+09:00",
   "overall_score": 69,
-  "fundamental": 18,
-  "technical": 30,
+  "fundamental": 22,
+  "technical": 26,
   "sentiment": 10,
   "macro": 11,
   "indices": [
     {
       "name": "S&P500",
-      "value": 7297.49,
-      "change": 1.6
+      "value": 7344.73,
+      "change": 0.65
     },
     {
       "name": "NASDAQ",
-      "value": 24129.5,
-      "change": 2.31
+      "value": 24479.21,
+      "change": 1.45
     },
     {
       "name": "日経平均",
-      "value": 60070.75,
-      "change": 2.32
+      "value": 60394.33,
+      "change": 0.54
     },
     {
       "name": "VIX",
-      "value": 23.48,
-      "change": -1.39
+      "value": 21.96,
+      "change": -7.77
     },
     {
       "name": "ドル円",
-      "value": 159.61,
-      "change": 0.21
+      "value": 159.76,
+      "change": 0.12
     }
   ],
   "actions": [
@@ -39,7 +39,7 @@
     },
     {
       "priority": "mid",
-      "text": "🇺🇸 米国株TOP：Amazon（AMZN）スコア70点"
+      "text": "🇺🇸 米国株TOP：Alphabet（GOOGL）スコア80点"
     },
     {
       "priority": "mid",
