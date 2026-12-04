@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-03T20:03:48.838511+09:00",
+  "updated": "2026-12-04T17:43:00.420667+09:00",
   "model": "Pelosi Eye - Policy × Innovation",
   "stocks": [
     {
       "code": "PANW",
       "name": "Palo Alto Networks",
-      "price": 404.58,
-      "start_price": 345.95,
-      "goal_price": 485.5,
-      "progress": 42,
+      "price": 461.91,
+      "start_price": 351.64,
+      "goal_price": 554.29,
+      "progress": 54,
       "status": "RUNNING",
-      "score": 75,
+      "score": 80,
       "signal": "分析済",
       "tags": [
         {
@@ -24,33 +24,33 @@
       ]
     },
     {
-      "code": "GOOGL",
-      "name": "Alphabet",
-      "price": 291.63,
-      "start_price": 285.0,
-      "goal_price": 387.7,
-      "progress": 6,
+      "code": "CRWD",
+      "name": "CrowdStrike",
+      "price": 271.62,
+      "start_price": 227.61,
+      "goal_price": 325.94,
+      "progress": 45,
       "status": "RUNNING",
-      "score": 70,
+      "score": 80,
       "signal": "分析済",
       "tags": [
         {
-          "label": "AI",
+          "label": "サイバー",
           "type": "hot"
         },
         {
-          "label": "クラウド",
-          "type": "growth"
+          "label": "政府調達",
+          "type": "policy"
         }
       ]
     },
     {
       "code": "TSLA",
       "name": "Tesla",
-      "price": 424.59,
-      "start_price": 385.01,
+      "price": 424.76,
+      "start_price": 386.99,
       "goal_price": 473.89,
-      "progress": 45,
+      "progress": 43,
       "status": "RUNNING",
       "score": 70,
       "signal": "分析済",
@@ -68,12 +68,12 @@
     {
       "code": "AVGO",
       "name": "Broadcom",
-      "price": 340.36,
-      "start_price": 326.66,
+      "price": 344.08,
+      "start_price": 327.59,
       "goal_price": 468.65,
-      "progress": 10,
+      "progress": 12,
       "status": "RUNNING",
-      "score": 55,
+      "score": 70,
       "signal": "分析済",
       "tags": [
         {
@@ -87,12 +87,54 @@
       ]
     },
     {
+      "code": "GOOGL",
+      "name": "Alphabet",
+      "price": 291.71,
+      "start_price": 285.14,
+      "goal_price": 387.7,
+      "progress": 6,
+      "status": "RUNNING",
+      "score": 60,
+      "signal": "分析済",
+      "tags": [
+        {
+          "label": "AI",
+          "type": "hot"
+        },
+        {
+          "label": "クラウド",
+          "type": "growth"
+        }
+      ]
+    },
+    {
+      "code": "V",
+      "name": "Visa",
+      "price": 430.33,
+      "start_price": 420.98,
+      "goal_price": 516.4,
+      "progress": 10,
+      "status": "RUNNING",
+      "score": 55,
+      "signal": "分析済",
+      "tags": [
+        {
+          "label": "金融",
+          "type": "policy"
+        },
+        {
+          "label": "安定",
+          "type": "growth"
+        }
+      ]
+    },
+    {
       "code": "NVDA",
       "name": "NVIDIA",
-      "price": 151.72,
-      "start_price": 161.45,
+      "price": 150.57,
+      "start_price": 158.99,
       "goal_price": 230.83,
-      "progress": -14,
+      "progress": -12,
       "status": "STANDBY",
       "score": 50,
       "signal": "分析済",
@@ -110,11 +152,11 @@
     {
       "code": "AAPL",
       "name": "Apple",
-      "price": 350.95,
-      "start_price": 351.14,
-      "goal_price": 421.14,
-      "progress": 0,
-      "status": "RUNNING",
+      "price": 346.85,
+      "start_price": 351.02,
+      "goal_price": 416.22,
+      "progress": -6,
+      "status": "STANDBY",
       "score": 50,
       "signal": "分析済",
       "tags": [
@@ -129,55 +171,13 @@
       ]
     },
     {
-      "code": "CRWD",
-      "name": "CrowdStrike",
-      "price": 239.25,
-      "start_price": 226.07,
-      "goal_price": 272.64,
-      "progress": 28,
-      "status": "RUNNING",
-      "score": 45,
-      "signal": "分析済",
-      "tags": [
-        {
-          "label": "サイバー",
-          "type": "hot"
-        },
-        {
-          "label": "政府調達",
-          "type": "policy"
-        }
-      ]
-    },
-    {
-      "code": "V",
-      "name": "Visa",
-      "price": 433.11,
-      "start_price": 421.25,
-      "goal_price": 519.73,
-      "progress": 12,
-      "status": "RUNNING",
-      "score": 45,
-      "signal": "分析済",
-      "tags": [
-        {
-          "label": "金融",
-          "type": "policy"
-        },
-        {
-          "label": "安定",
-          "type": "growth"
-        }
-      ]
-    },
-    {
       "code": "AMZN",
       "name": "Amazon",
-      "price": 262.47,
-      "start_price": 260.05,
-      "goal_price": 314.96,
-      "progress": 4,
-      "status": "RUNNING",
+      "price": 258.78,
+      "start_price": 259.69,
+      "goal_price": 272.84,
+      "progress": -7,
+      "status": "STANDBY",
       "score": 45,
       "signal": "分析済",
       "tags": [
@@ -194,8 +194,8 @@
     {
       "code": "MSFT",
       "name": "Microsoft",
-      "price": 476.54,
-      "start_price": 509.17,
+      "price": 467.11,
+      "start_price": 504.79,
       "goal_price": 530.17,
       "progress": -100,
       "status": "STANDBY",
