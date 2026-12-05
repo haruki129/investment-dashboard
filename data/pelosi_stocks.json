@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-05T02:47:07.254793+09:00",
+  "updated": "2026-12-05T11:47:38.244149+09:00",
   "model": "Pelosi Eye - Policy × Innovation",
   "stocks": [
     {
       "code": "PANW",
       "name": "Palo Alto Networks",
-      "price": 458.96,
-      "start_price": 358.86,
-      "goal_price": 550.75,
-      "progress": 52,
+      "price": 466.61,
+      "start_price": 359.24,
+      "goal_price": 559.93,
+      "progress": 54,
       "status": "RUNNING",
-      "score": 80,
+      "score": 90,
       "signal": "分析済",
       "tags": [
         {
@@ -26,10 +26,10 @@
     {
       "code": "CRWD",
       "name": "CrowdStrike",
-      "price": 263.73,
-      "start_price": 229.93,
-      "goal_price": 316.48,
-      "progress": 39,
+      "price": 267.31,
+      "start_price": 230.11,
+      "goal_price": 320.77,
+      "progress": 41,
       "status": "RUNNING",
       "score": 80,
       "signal": "分析済",
@@ -47,10 +47,10 @@
     {
       "code": "TSLA",
       "name": "Tesla",
-      "price": 410.93,
-      "start_price": 390.36,
+      "price": 410.65,
+      "start_price": 390.34,
       "goal_price": 473.89,
-      "progress": 25,
+      "progress": 24,
       "status": "RUNNING",
       "score": 70,
       "signal": "分析済",
@@ -66,12 +66,33 @@
       ]
     },
     {
+      "code": "AVGO",
+      "name": "Broadcom",
+      "price": 317.18,
+      "start_price": 328.87,
+      "goal_price": 468.65,
+      "progress": -8,
+      "status": "STANDBY",
+      "score": 65,
+      "signal": "分析済",
+      "tags": [
+        {
+          "label": "半導体",
+          "type": "hot"
+        },
+        {
+          "label": "AI",
+          "type": "growth"
+        }
+      ]
+    },
+    {
       "code": "GOOGL",
       "name": "Alphabet",
-      "price": 286.68,
-      "start_price": 285.35,
+      "price": 285.39,
+      "start_price": 285.28,
       "goal_price": 387.7,
-      "progress": 1,
+      "progress": 0,
       "status": "RUNNING",
       "score": 60,
       "signal": "分析済",
@@ -87,33 +108,12 @@
       ]
     },
     {
-      "code": "AVGO",
-      "name": "Broadcom",
-      "price": 314.98,
-      "start_price": 328.76,
-      "goal_price": 468.65,
-      "progress": -10,
-      "status": "STANDBY",
-      "score": 60,
-      "signal": "分析済",
-      "tags": [
-        {
-          "label": "半導体",
-          "type": "hot"
-        },
-        {
-          "label": "AI",
-          "type": "growth"
-        }
-      ]
-    },
-    {
       "code": "V",
       "name": "Visa",
-      "price": 431.96,
-      "start_price": 421.48,
-      "goal_price": 518.35,
-      "progress": 11,
+      "price": 430.97,
+      "start_price": 421.43,
+      "goal_price": 517.16,
+      "progress": 10,
       "status": "RUNNING",
       "score": 55,
       "signal": "分析済",
@@ -131,10 +131,10 @@
     {
       "code": "NVDA",
       "name": "NVIDIA",
-      "price": 138.25,
-      "start_price": 156.84,
+      "price": 138.81,
+      "start_price": 156.86,
       "goal_price": 230.83,
-      "progress": -25,
+      "progress": -24,
       "status": "STANDBY",
       "score": 50,
       "signal": "分析済",
@@ -152,10 +152,10 @@
     {
       "code": "AAPL",
       "name": "Apple",
-      "price": 347.51,
-      "start_price": 351.2,
-      "goal_price": 417.01,
-      "progress": -6,
+      "price": 345.87,
+      "start_price": 351.12,
+      "goal_price": 415.04,
+      "progress": -8,
       "status": "STANDBY",
       "score": 50,
       "signal": "分析済",
@@ -173,10 +173,10 @@
     {
       "code": "AMZN",
       "name": "Amazon",
-      "price": 253.06,
-      "start_price": 259.33,
+      "price": 254.52,
+      "start_price": 259.41,
       "goal_price": 272.84,
-      "progress": -46,
+      "progress": -36,
       "status": "STANDBY",
       "score": 45,
       "signal": "分析済",
@@ -194,12 +194,12 @@
     {
       "code": "MSFT",
       "name": "Microsoft",
-      "price": 450.8,
-      "start_price": 500.59,
+      "price": 450.0,
+      "start_price": 500.55,
       "goal_price": 530.17,
       "progress": -100,
       "status": "STANDBY",
-      "score": 30,
+      "score": 35,
       "signal": "分析済",
       "tags": [
         {
