@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-09T06:12:38.367181+09:00",
+  "updated": "2026-12-10T01:05:35.507679+09:00",
   "model": "Pelosi Eye - Policy × Innovation",
   "stocks": [
     {
       "code": "PANW",
       "name": "Palo Alto Networks",
-      "price": 471.11,
-      "start_price": 373.31,
-      "goal_price": 565.33,
-      "progress": 51,
+      "price": 458.68,
+      "start_price": 379.93,
+      "goal_price": 550.42,
+      "progress": 46,
       "status": "RUNNING",
-      "score": 90,
+      "score": 80,
       "signal": "分析済",
       "tags": [
         {
@@ -26,12 +26,12 @@
     {
       "code": "CRWD",
       "name": "CrowdStrike",
-      "price": 257.23,
-      "start_price": 232.97,
+      "price": 249.83,
+      "start_price": 234.18,
       "goal_price": 272.64,
-      "progress": 61,
+      "progress": 41,
       "status": "RUNNING",
-      "score": 80,
+      "score": 65,
       "signal": "分析済",
       "tags": [
         {
@@ -47,10 +47,10 @@
     {
       "code": "NVDA",
       "name": "NVIDIA",
-      "price": 129.86,
-      "start_price": 151.66,
+      "price": 133.89,
+      "start_price": 149.93,
       "goal_price": 230.83,
-      "progress": -28,
+      "progress": -20,
       "status": "STANDBY",
       "score": 50,
       "signal": "分析済",
@@ -66,33 +66,12 @@
       ]
     },
     {
-      "code": "AAPL",
-      "name": "Apple",
-      "price": 354.05,
-      "start_price": 351.67,
-      "goal_price": 424.86,
-      "progress": 3,
-      "status": "RUNNING",
-      "score": 50,
-      "signal": "分析済",
-      "tags": [
-        {
-          "label": "AI",
-          "type": "hot"
-        },
-        {
-          "label": "ブランド",
-          "type": "growth"
-        }
-      ]
-    },
-    {
       "code": "V",
       "name": "Visa",
-      "price": 437.3,
-      "start_price": 422.82,
-      "goal_price": 524.76,
-      "progress": 14,
+      "price": 439.71,
+      "start_price": 423.66,
+      "goal_price": 527.65,
+      "progress": 15,
       "status": "RUNNING",
       "score": 50,
       "signal": "分析済",
@@ -110,12 +89,12 @@
     {
       "code": "GOOGL",
       "name": "Alphabet",
-      "price": 284.55,
-      "start_price": 285.05,
+      "price": 283.12,
+      "start_price": 284.85,
       "goal_price": 387.4,
-      "progress": 0,
-      "status": "RUNNING",
-      "score": 45,
+      "progress": -2,
+      "status": "STANDBY",
+      "score": 40,
       "signal": "分析済",
       "tags": [
         {
@@ -129,22 +108,22 @@
       ]
     },
     {
-      "code": "TSLA",
-      "name": "Tesla",
-      "price": 364.7,
-      "start_price": 390.17,
-      "goal_price": 473.89,
-      "progress": -30,
-      "status": "STANDBY",
+      "code": "AAPL",
+      "name": "Apple",
+      "price": 352.27,
+      "start_price": 351.87,
+      "goal_price": 422.72,
+      "progress": 1,
+      "status": "RUNNING",
       "score": 40,
       "signal": "分析済",
       "tags": [
         {
-          "label": "EV",
+          "label": "AI",
           "type": "hot"
         },
         {
-          "label": "AI",
+          "label": "ブランド",
           "type": "growth"
         }
       ]
@@ -152,10 +131,10 @@
     {
       "code": "AMZN",
       "name": "Amazon",
-      "price": 259.43,
-      "start_price": 258.83,
+      "price": 259.64,
+      "start_price": 258.27,
       "goal_price": 272.84,
-      "progress": 4,
+      "progress": 9,
       "status": "RUNNING",
       "score": 40,
       "signal": "分析済",
@@ -173,10 +152,10 @@
     {
       "code": "MSFT",
       "name": "Microsoft",
-      "price": 476.88,
-      "start_price": 493.63,
+      "price": 460.95,
+      "start_price": 490.07,
       "goal_price": 530.17,
-      "progress": -46,
+      "progress": -73,
       "status": "STANDBY",
       "score": 30,
       "signal": "分析済",
@@ -192,12 +171,33 @@
       ]
     },
     {
+      "code": "TSLA",
+      "name": "Tesla",
+      "price": 358.16,
+      "start_price": 389.09,
+      "goal_price": 473.89,
+      "progress": -36,
+      "status": "STANDBY",
+      "score": 30,
+      "signal": "分析済",
+      "tags": [
+        {
+          "label": "EV",
+          "type": "hot"
+        },
+        {
+          "label": "AI",
+          "type": "growth"
+        }
+      ]
+    },
+    {
       "code": "AVGO",
       "name": "Broadcom",
-      "price": 312.04,
-      "start_price": 329.33,
+      "price": 315.95,
+      "start_price": 328.53,
       "goal_price": 468.65,
-      "progress": -12,
+      "progress": -9,
       "status": "STANDBY",
       "score": 30,
       "signal": "分析済",
