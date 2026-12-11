@@ -1,49 +1,49 @@
 {
-  "timestamp": "2026-12-10T18:15:00.283082+09:00",
-  "overall_score": 67,
-  "fundamental": 21,
-  "technical": 24,
-  "sentiment": 10,
+  "timestamp": "2026-12-11T16:29:37.775341+09:00",
+  "overall_score": 51,
+  "fundamental": 18,
+  "technical": 15,
+  "sentiment": 6,
   "macro": 12,
   "indices": [
     {
       "name": "S&P500",
-      "value": 7258.07,
-      "change": 0.01
+      "value": 7046.57,
+      "change": -2.91
     },
     {
       "name": "NASDAQ",
-      "value": 24063.38,
-      "change": 0.16
+      "value": 23334.34,
+      "change": -3.03
     },
     {
       "name": "日経平均",
-      "value": 59814.04,
-      "change": 0.77
+      "value": 57564.61,
+      "change": -3.76
     },
     {
       "name": "VIX",
-      "value": 21.7,
-      "change": 4.68
+      "value": 26.23,
+      "change": 26.53
     },
     {
       "name": "ドル円",
-      "value": 161.12,
-      "change": 0.24
+      "value": 161.37,
+      "change": 0.17
     }
   ],
   "actions": [
     {
-      "priority": "high",
-      "text": "🎯 買い検討環境（67点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
+      "priority": "mid",
+      "text": "⚖️ 中立環境（51点）。ポジションは資金の5-10%に抑制"
     },
     {
       "priority": "mid",
-      "text": "🇺🇸 米国株TOP：Palo Alto Networks（PANW）スコア90点"
+      "text": "🇺🇸 米国株TOP：Palo Alto Networks（PANW）スコア75点"
     },
     {
       "priority": "mid",
-      "text": "🇯🇵 日本株TOP：pluszero（5132.T）スコア70点"
+      "text": "🇯🇵 日本株TOP：pluszero（5132.T）スコア80点"
     }
   ]
 }
