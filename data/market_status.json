@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-12T11:15:26.867476+09:00",
-  "overall_score": 62,
-  "fundamental": 14,
-  "technical": 26,
+  "timestamp": "2026-12-13T02:51:06.277372+09:00",
+  "overall_score": 65,
+  "fundamental": 20,
+  "technical": 23,
   "sentiment": 10,
   "macro": 12,
   "indices": [
@@ -18,8 +18,8 @@
     },
     {
       "name": "日経平均",
-      "value": 59814.04,
-      "change": 0.77
+      "value": 57564.61,
+      "change": -3.76
     },
     {
       "name": "VIX",
@@ -35,15 +35,15 @@
   "actions": [
     {
       "priority": "high",
-      "text": "🎯 買い検討環境（62点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
+      "text": "🎯 買い検討環境（65点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
     },
     {
       "priority": "mid",
-      "text": "🇺🇸 米国株TOP：NVIDIA（NVDA）スコア50点"
+      "text": "🇺🇸 米国株TOP：Palo Alto Networks（PANW）スコア75点"
     },
     {
       "priority": "mid",
-      "text": "🇯🇵 日本株TOP：pluszero（5132.T）スコア70点"
+      "text": "🇯🇵 日本株TOP：pluszero（5132.T）スコア80点"
     }
   ]
 }
