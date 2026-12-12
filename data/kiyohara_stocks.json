@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T16:29:37.775341+09:00",
+  "updated": "2026-12-12T11:15:26.867476+09:00",
   "model": "Kiyohara Eye - Small Cap Growth × Q Ratio",
   "note": "時価総額500億円以下／ROE15%以上／Qレシオ1.0以上",
   "stocks": [
@@ -11,7 +11,7 @@
       "goal_price": 2854.75,
       "progress": -39,
       "status": "STANDBY",
-      "score": 80,
+      "score": 70,
       "signal": "分析済",
       "tags": [
         {
