@@ -1,45 +1,45 @@
 {
-  "timestamp": "2026-12-16T00:18:08.706382+09:00",
-  "overall_score": 65,
-  "fundamental": 19,
-  "technical": 24,
+  "timestamp": "2026-12-16T18:26:51.233481+09:00",
+  "overall_score": 51,
+  "fundamental": 14,
+  "technical": 15,
   "sentiment": 10,
   "macro": 12,
   "indices": [
     {
       "name": "S&P500",
-      "value": 6963.63,
-      "change": -0.3
+      "value": NaN,
+      "change": NaN
     },
     {
       "name": "NASDAQ",
-      "value": 23333.61,
-      "change": 0.11
+      "value": NaN,
+      "change": NaN
     },
     {
       "name": "日経平均",
-      "value": 58683.56,
-      "change": 1.94
+      "value": 58033.11,
+      "change": -1.11
     },
     {
       "name": "VIX",
-      "value": 24.3,
-      "change": -1.26
+      "value": 24.29,
+      "change": -1.3
     },
     {
       "name": "ドル円",
-      "value": 161.94,
-      "change": 0.33
+      "value": 162.09,
+      "change": 0.2
     }
   ],
   "actions": [
     {
-      "priority": "high",
-      "text": "🎯 買い検討環境（65点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
+      "priority": "mid",
+      "text": "⚖️ 中立環境（51点）。ポジションは資金の5-10%に抑制"
     },
     {
       "priority": "mid",
-      "text": "🇺🇸 米国株TOP：Palo Alto Networks（PANW）スコア70点"
+      "text": "🇺🇸 米国株TOP：NVIDIA（NVDA）スコア50点"
     },
     {
       "priority": "mid",
