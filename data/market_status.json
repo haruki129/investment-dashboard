@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-17T07:30:49.962444+09:00",
-  "overall_score": 68,
+  "timestamp": "2026-12-17T18:23:47.307244+09:00",
+  "overall_score": 72,
   "fundamental": 20,
-  "technical": 26,
+  "technical": 30,
   "sentiment": 10,
   "macro": 12,
   "indices": [
@@ -18,24 +18,24 @@
     },
     {
       "name": "日経平均",
-      "value": 58198.21,
-      "change": -0.83
+      "value": 59765.96,
+      "change": 2.99
     },
     {
       "name": "VIX",
-      "value": 23.77,
-      "change": -6.42
+      "value": 22.27,
+      "change": -6.31
     },
     {
       "name": "ドル円",
-      "value": 162.12,
-      "change": 0.22
+      "value": 162.02,
+      "change": 0.14
     }
   ],
   "actions": [
     {
       "priority": "high",
-      "text": "🎯 買い検討環境（68点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
+      "text": "🎯 買い検討環境（72点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
     },
     {
       "priority": "mid",
