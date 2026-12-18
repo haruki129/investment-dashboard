@@ -1,45 +1,45 @@
 {
-  "timestamp": "2026-12-18T18:15:42.371613+09:00",
-  "overall_score": 74,
-  "fundamental": 22,
+  "timestamp": "2026-12-19T04:33:46.941798+09:00",
+  "overall_score": 80,
+  "fundamental": 24,
   "technical": 30,
-  "sentiment": 10,
+  "sentiment": 14,
   "macro": 12,
   "indices": [
     {
       "name": "S&P500",
-      "value": 7196.6,
-      "change": 3.19
+      "value": 7291.93,
+      "change": 1.32
     },
     {
       "name": "NASDAQ",
-      "value": 24420.18,
-      "change": 4.14
+      "value": 24793.51,
+      "change": 1.53
     },
     {
       "name": "日経平均",
-      "value": 60482.35,
-      "change": 1.2
+      "value": 59765.96,
+      "change": 2.99
     },
     {
       "name": "VIX",
-      "value": 20.94,
-      "change": 2.75
+      "value": 17.78,
+      "change": -12.76
     },
     {
       "name": "ドル円",
-      "value": 161.41,
-      "change": -0.45
+      "value": 161.63,
+      "change": -0.31
     }
   ],
   "actions": [
     {
       "priority": "high",
-      "text": "🎯 買い検討環境（74点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
+      "text": "🔥 強い買いシグナル中（80点）。ペロシTOP3（NVIDIA等）に注目"
     },
     {
       "priority": "mid",
-      "text": "🇺🇸 米国株TOP：Broadcom（AVGO）スコア90点"
+      "text": "🇺🇸 米国株TOP：NVIDIA（NVDA）スコア90点"
     },
     {
       "priority": "mid",
