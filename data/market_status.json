@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-19T09:09:31.641349+09:00",
+  "timestamp": "2026-12-19T17:57:22.310121+09:00",
   "overall_score": 82,
   "fundamental": 26,
   "technical": 30,
@@ -18,8 +18,8 @@
     },
     {
       "name": "日経平均",
-      "value": 59765.96,
-      "change": 2.99
+      "value": 60482.35,
+      "change": 1.2
     },
     {
       "name": "VIX",
