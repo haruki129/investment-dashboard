@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-21T09:16:03.198008+09:00",
+  "updated": "2026-12-21T19:13:22.380732+09:00",
   "model": "Kiyohara Eye - Small Cap Growth × Q Ratio",
   "note": "時価総額500億円以下／ROE15%以上／Qレシオ1.0以上",
   "stocks": [
     {
       "code": "5132.T",
       "name": "pluszero",
-      "price": 1079.0,
-      "start_price": 1358.6,
+      "price": 1053.0,
+      "start_price": 1357.3,
       "goal_price": 2854.75,
-      "progress": -19,
+      "progress": -20,
       "status": "STANDBY",
       "score": 80,
       "signal": "分析済",
@@ -27,8 +27,8 @@
     {
       "code": "9158.T",
       "name": "シーユーシー",
-      "price": 422.0,
-      "start_price": 425.3,
+      "price": 419.0,
+      "start_price": 425.15,
       "goal_price": 1017.45,
       "progress": -1,
       "status": "STANDBY",
@@ -46,31 +46,10 @@
       ]
     },
     {
-      "code": "4011.T",
-      "name": "ヘッドウォータース",
-      "price": 1599.0,
-      "start_price": 1500.2,
-      "goal_price": 3505.5,
-      "progress": 5,
-      "status": "RUNNING",
-      "score": 40,
-      "signal": "分析済",
-      "tags": [
-        {
-          "label": "AI",
-          "type": "hot"
-        },
-        {
-          "label": "小型",
-          "type": "policy"
-        }
-      ]
-    },
-    {
       "code": "4592.T",
       "name": "サンバイオ",
-      "price": 821.0,
-      "start_price": 795.55,
+      "price": 816.0,
+      "start_price": 799.45,
       "goal_price": 2556.45,
       "progress": 1,
       "status": "RUNNING",
@@ -90,8 +69,8 @@
     {
       "code": "7380.T",
       "name": "十六FG",
-      "price": 1937.0,
-      "start_price": 2016.2,
+      "price": 1941.5,
+      "start_price": 2016.42,
       "goal_price": 2793.0,
       "progress": -10,
       "status": "STANDBY",
@@ -111,10 +90,10 @@
     {
       "code": "4180.T",
       "name": "Appier Group",
-      "price": 1349.0,
-      "start_price": 1347.7,
+      "price": 1394.0,
+      "start_price": 1349.95,
       "goal_price": 1614.05,
-      "progress": 0,
+      "progress": 17,
       "status": "RUNNING",
       "score": 37,
       "signal": "分析済",
@@ -130,12 +109,33 @@
       ]
     },
     {
+      "code": "4011.T",
+      "name": "ヘッドウォータース",
+      "price": 1707.0,
+      "start_price": 1505.6,
+      "goal_price": 3505.5,
+      "progress": 10,
+      "status": "RUNNING",
+      "score": 30,
+      "signal": "分析済",
+      "tags": [
+        {
+          "label": "AI",
+          "type": "hot"
+        },
+        {
+          "label": "小型",
+          "type": "policy"
+        }
+      ]
+    },
+    {
       "code": "6920.T",
       "name": "レーザーテック",
-      "price": 38260.0,
-      "start_price": 35615.25,
+      "price": 40300.0,
+      "start_price": 36117.75,
       "goal_price": 55431.74,
-      "progress": 13,
+      "progress": 22,
       "status": "RUNNING",
       "score": 30,
       "signal": "分析済",
@@ -153,10 +153,10 @@
     {
       "code": "4375.T",
       "name": "セーフィー",
-      "price": 693.0,
-      "start_price": 647.5,
+      "price": 742.0,
+      "start_price": 654.05,
       "goal_price": 912.0,
-      "progress": 17,
+      "progress": 34,
       "status": "RUNNING",
       "score": 30,
       "signal": "分析済",
