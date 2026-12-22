@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-22T07:25:36.054399+09:00",
+  "updated": "2026-12-22T18:55:12.299058+09:00",
   "model": "Pelosi Eye - Policy × Innovation",
   "stocks": [
     {
       "code": "AVGO",
       "name": "Broadcom",
       "price": 399.79,
-      "start_price": 337.32,
-      "goal_price": 468.65,
+      "start_price": 336.73,
+      "goal_price": 467.79,
       "progress": 48,
       "status": "RUNNING",
       "score": 90,
