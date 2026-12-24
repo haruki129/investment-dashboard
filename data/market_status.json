@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-24T10:13:30.421530+09:00",
-  "overall_score": 64,
-  "fundamental": 14,
-  "technical": 24,
+  "timestamp": "2026-12-24T18:56:38.234537+09:00",
+  "overall_score": 76,
+  "fundamental": 24,
+  "technical": 26,
   "sentiment": 14,
   "macro": 12,
   "indices": [
@@ -18,28 +18,28 @@
     },
     {
       "name": "日経平均",
-      "value": 60601.55,
-      "change": -0.68
+      "value": 60615.39,
+      "change": 0.7
     },
     {
       "name": "VIX",
-      "value": 15.68,
-      "change": -9.63
+      "value": 15.6,
+      "change": -0.51
     },
     {
       "name": "ドル円",
-      "value": 161.84,
-      "change": 0.14
+      "value": 161.96,
+      "change": 0.21
     }
   ],
   "actions": [
     {
       "priority": "high",
-      "text": "🎯 買い検討環境（64点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
+      "text": "🎯 買い検討環境（76点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
     },
     {
       "priority": "mid",
-      "text": "🇺🇸 米国株TOP：NVIDIA（NVDA）スコア50点"
+      "text": "🇺🇸 米国株TOP：Broadcom（AVGO）スコア90点"
     },
     {
       "priority": "mid",
