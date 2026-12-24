@@ -1,41 +1,41 @@
 {
-  "timestamp": "2026-12-24T18:56:38.234537+09:00",
-  "overall_score": 76,
-  "fundamental": 24,
-  "technical": 26,
-  "sentiment": 14,
+  "timestamp": "2026-12-25T05:29:50.064520+09:00",
+  "overall_score": 74,
+  "fundamental": 23,
+  "technical": 21,
+  "sentiment": 18,
   "macro": 12,
   "indices": [
     {
       "name": "S&P500",
-      "value": 7378.44,
-      "change": 0.82
+      "value": 7430.93,
+      "change": 0.71
     },
     {
       "name": "NASDAQ",
-      "value": 25028.96,
-      "change": 1.14
+      "value": 25187.15,
+      "change": 0.63
     },
     {
       "name": "日経平均",
-      "value": 60615.39,
-      "change": 0.7
+      "value": 60196.63,
+      "change": -1.34
     },
     {
       "name": "VIX",
-      "value": 15.6,
-      "change": -0.51
+      "value": 14.82,
+      "change": -5.48
     },
     {
       "name": "ドル円",
-      "value": 161.96,
-      "change": 0.21
+      "value": 161.92,
+      "change": 0.19
     }
   ],
   "actions": [
     {
       "priority": "high",
-      "text": "🎯 買い検討環境（76点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
+      "text": "🎯 買い検討環境（74点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
     },
     {
       "priority": "mid",
