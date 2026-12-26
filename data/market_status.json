@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T05:26:40.612876+09:00",
+  "timestamp": "2026-12-26T09:58:34.803986+09:00",
   "overall_score": 77,
   "fundamental": 23,
   "technical": 24,
@@ -28,8 +28,8 @@
     },
     {
       "name": "ドル円",
-      "value": 161.8,
-      "change": -0.01
+      "value": 161.81,
+      "change": 0.12
     }
   ],
   "actions": [
