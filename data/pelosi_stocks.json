@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-29T19:34:04.257008+09:00",
+  "updated": "2026-12-30T06:45:26.507096+09:00",
   "model": "Pelosi Eye - Policy × Innovation",
   "stocks": [
     {
       "code": "PANW",
       "name": "Palo Alto Networks",
-      "price": 500.11,
-      "start_price": 457.9,
-      "goal_price": 600.13,
-      "progress": 30,
+      "price": 507.71,
+      "start_price": 463.09,
+      "goal_price": 609.25,
+      "progress": 31,
       "status": "RUNNING",
       "score": 70,
       "signal": "分析済",
@@ -26,10 +26,10 @@
     {
       "code": "CRWD",
       "name": "CrowdStrike",
-      "price": 259.28,
-      "start_price": 246.87,
-      "goal_price": 272.64,
-      "progress": 48,
+      "price": 263.13,
+      "start_price": 248.27,
+      "goal_price": 315.76,
+      "progress": 22,
       "status": "RUNNING",
       "score": 70,
       "signal": "分析済",
@@ -47,10 +47,10 @@
     {
       "code": "AVGO",
       "name": "Broadcom",
-      "price": 404.12,
-      "start_price": 355.01,
+      "price": 397.98,
+      "start_price": 358.72,
       "goal_price": 467.79,
-      "progress": 44,
+      "progress": 36,
       "status": "RUNNING",
       "score": 70,
       "signal": "分析済",
@@ -66,35 +66,14 @@
       ]
     },
     {
-      "code": "AMZN",
-      "name": "Amazon",
-      "price": 274.04,
-      "start_price": 260.68,
-      "goal_price": 328.85,
-      "progress": 20,
-      "status": "RUNNING",
-      "score": 60,
-      "signal": "分析済",
-      "tags": [
-        {
-          "label": "クラウド",
-          "type": "hot"
-        },
-        {
-          "label": "EC",
-          "type": "growth"
-        }
-      ]
-    },
-    {
       "code": "V",
       "name": "Visa",
-      "price": 447.08,
-      "start_price": 432.1,
-      "goal_price": 536.5,
-      "progress": 14,
+      "price": 446.89,
+      "start_price": 433.01,
+      "goal_price": 536.27,
+      "progress": 13,
       "status": "RUNNING",
-      "score": 50,
+      "score": 60,
       "signal": "分析済",
       "tags": [
         {
@@ -108,12 +87,33 @@
       ]
     },
     {
+      "code": "AMZN",
+      "name": "Amazon",
+      "price": 273.99,
+      "start_price": 261.45,
+      "goal_price": 328.79,
+      "progress": 19,
+      "status": "RUNNING",
+      "score": 50,
+      "signal": "分析済",
+      "tags": [
+        {
+          "label": "クラウド",
+          "type": "hot"
+        },
+        {
+          "label": "EC",
+          "type": "growth"
+        }
+      ]
+    },
+    {
       "code": "MSFT",
       "name": "Microsoft",
-      "price": 463.73,
-      "start_price": 455.18,
+      "price": 461.84,
+      "start_price": 453.91,
       "goal_price": 530.17,
-      "progress": 11,
+      "progress": 10,
       "status": "RUNNING",
       "score": 40,
       "signal": "分析済",
@@ -131,10 +131,10 @@
     {
       "code": "GOOGL",
       "name": "Alphabet",
-      "price": 290.16,
-      "start_price": 283.43,
+      "price": 285.55,
+      "start_price": 282.96,
       "goal_price": 387.4,
-      "progress": 6,
+      "progress": 2,
       "status": "RUNNING",
       "score": 40,
       "signal": "分析済",
@@ -152,9 +152,9 @@
     {
       "code": "AAPL",
       "name": "Apple",
-      "price": 343.76,
-      "start_price": 342.68,
-      "goal_price": 412.51,
+      "price": 343.4,
+      "start_price": 342.15,
+      "goal_price": 412.08,
       "progress": 2,
       "status": "RUNNING",
       "score": 40,
@@ -173,10 +173,10 @@
     {
       "code": "NVDA",
       "name": "NVIDIA",
-      "price": 141.85,
-      "start_price": 137.12,
+      "price": 140.11,
+      "start_price": 136.51,
       "goal_price": 230.83,
-      "progress": 5,
+      "progress": 4,
       "status": "RUNNING",
       "score": 35,
       "signal": "分析済",
@@ -194,9 +194,9 @@
     {
       "code": "TSLA",
       "name": "Tesla",
-      "price": 385.83,
-      "start_price": 384.79,
-      "goal_price": 445.93,
+      "price": 384.24,
+      "start_price": 383.32,
+      "goal_price": 439.96,
       "progress": 2,
       "status": "RUNNING",
       "score": 30,
