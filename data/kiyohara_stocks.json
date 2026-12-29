@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T19:58:18.555693+09:00",
+  "updated": "2026-12-29T09:06:34.536046+09:00",
   "model": "Kiyohara Eye - Small Cap Growth × Q Ratio",
   "note": "時価総額500億円以下／ROE15%以上／Qレシオ1.0以上",
   "stocks": [
@@ -90,11 +90,11 @@
     {
       "code": "4180.T",
       "name": "Appier Group",
-      "price": 1412.0,
-      "start_price": 1346.5,
-      "goal_price": 1614.05,
-      "progress": 24,
-      "status": "RUNNING",
+      "price": NaN,
+      "start_price": NaN,
+      "goal_price": NaN,
+      "progress": 0,
+      "status": "STANDBY",
       "score": 37,
       "signal": "分析済",
       "tags": [
@@ -132,10 +132,10 @@
     {
       "code": "6920.T",
       "name": "レーザーテック",
-      "price": 37220.0,
-      "start_price": 37519.0,
-      "goal_price": 55431.74,
-      "progress": -2,
+      "price": NaN,
+      "start_price": NaN,
+      "goal_price": NaN,
+      "progress": 0,
       "status": "STANDBY",
       "score": 30,
       "signal": "分析済",

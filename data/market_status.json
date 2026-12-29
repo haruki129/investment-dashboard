@@ -1,45 +1,45 @@
 {
-  "timestamp": "2026-12-28T19:58:18.555693+09:00",
-  "overall_score": 71,
-  "fundamental": 23,
-  "technical": 22,
+  "timestamp": "2026-12-29T09:06:34.536046+09:00",
+  "overall_score": 65,
+  "fundamental": 21,
+  "technical": 18,
   "sentiment": 14,
   "macro": 12,
   "indices": [
     {
       "name": "S&P500",
-      "value": 7430.93,
-      "change": 0.71
+      "value": 7418.97,
+      "change": -0.16
     },
     {
       "name": "NASDAQ",
-      "value": 25187.15,
-      "change": 0.63
+      "value": 25090.63,
+      "change": -0.38
     },
     {
       "name": "日経平均",
-      "value": 59947.27,
-      "change": -0.49
+      "value": 60245.04,
+      "change": -0.61
     },
     {
       "name": "VIX",
-      "value": 17.14,
-      "change": 15.65
+      "value": 15.43,
+      "change": 4.12
     },
     {
       "name": "ドル円",
-      "value": 162.67,
-      "change": 0.53
+      "value": 162.59,
+      "change": 0.42
     }
   ],
   "actions": [
     {
       "priority": "high",
-      "text": "🎯 買い検討環境（71点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
+      "text": "🎯 買い検討環境（65点）。ペロシTOP5とQレシオ高い清原TOP3を優先チェック"
     },
     {
       "priority": "mid",
-      "text": "🇺🇸 米国株TOP：Broadcom（AVGO）スコア90点"
+      "text": "🇺🇸 米国株TOP：Palo Alto Networks（PANW）スコア70点"
     },
     {
       "priority": "mid",
