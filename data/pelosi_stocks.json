@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:06:17.331132+09:00",
+  "updated": "2026-12-31T19:21:49.861766+09:00",
   "model": "Pelosi Eye - Policy × Innovation",
   "stocks": [
     {
@@ -68,9 +68,9 @@
     {
       "code": "V",
       "name": "Visa",
-      "price": 442.75,
-      "start_price": 433.9,
-      "goal_price": 531.3,
+      "price": 443.11,
+      "start_price": 433.91,
+      "goal_price": 531.73,
       "progress": 9,
       "status": "RUNNING",
       "score": 50,
