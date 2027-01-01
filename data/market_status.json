@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T06:14:32.471833+09:00",
+  "timestamp": "2027-01-01T19:47:43.388393+09:00",
   "overall_score": 65,
   "fundamental": 19,
   "technical": 20,
@@ -23,13 +23,13 @@
     },
     {
       "name": "VIX",
-      "value": 17.7,
-      "change": 5.23
+      "value": 17.69,
+      "change": 5.17
     },
     {
       "name": "ドル円",
-      "value": 162.97,
-      "change": 0.14
+      "value": 162.55,
+      "change": 0.08
     }
   ],
   "actions": [
